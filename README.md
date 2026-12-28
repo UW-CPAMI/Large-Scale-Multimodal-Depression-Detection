@@ -180,7 +180,7 @@ python mainkfold.py \
 
 ### 📖 Citation
 
-- If you find this project useful for your research, please cite [our paper](https://arxiv.org/abs/****.*****):
+- If you find this project useful for your research, please cite [our paper](https://arxiv.org/abs/2508.06701):
 
 ```bibtex
 @article{haque2025mmfformer,
